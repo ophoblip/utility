@@ -1,11 +1,17 @@
 {
     "ocrastd": {
-        "normal": "ocrastd_normal_3fa5bb52e917458807115ae2ff6d15a0"
+        "normal": "ocrastd_normal_d4c90dccc75e1b44ee005f3ca337d619"
     },
     "avalonbold": {
-        "normal": "avalonbold_normal_65947924f4beefd1d56811bd46062810"
+        "normal": "avalonbold_normal_c9218554ce19ceec64daa40352f0e8d9"
     },
     "avalon": {
-        "normal": "avalon_normal_d3853e9abff0a5261656dd4a38f9af48"
+        "normal": "avalon_normal_72d4a39a407264bca01b3e88391f2b08"
+    },
+    "arial": {
+        "normal": "arial_normal_21b8f3806a8cfa8593b14a3d1cfdac9c"
+    },
+    "arialbd": {
+        "normal": "arialbd_normal_f3c851151f1486ec662220e8d926d6ae"
     }
 }
